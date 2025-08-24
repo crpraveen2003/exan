@@ -1,0 +1,53 @@
+.student-results-page {
+	padding: 20px;
+}
+
+.highlight-row {
+	background-color: var(--accent-bg);
+	border-left: 3px solid var(--primary);
+}
+
+.exam-leaderboards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 20px;
+	margin-top: 16px;
+}
+
+.exam-leaderboard {
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 16px;
+	background: var(--panel-bg);
+}
+
+.exam-leaderboard h4 {
+	margin: 0 0 12px 0;
+	color: var(--primary);
+	font-size: 16px;
+}
+
+.table.compact {
+	font-size: 14px;
+}
+
+.table.compact th,
+.table.compact td {
+	padding: 8px 12px;
+}
+
+.badge.success {
+	background-color: var(--success);
+	color: white;
+}
+
+.badge.primary {
+	background-color: var(--primary);
+	color: white;
+}
+
+.kpi .value {
+	font-size: 32px;
+	font-weight: 700;
+	color: var(--primary);
+} 
